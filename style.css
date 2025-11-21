@@ -1,0 +1,110 @@
+/* style.css - (Tambahan dan Modifikasi dari sebelumnya) */
+
+/* --- Font & Body Setup --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #4A90E2; 
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+#profile-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5em;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+#profile-btn:hover { color: #ffd700; }
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 25px;
+}
+.full-width { grid-column: span 2; }
+/* ... (Gaya card, input-group, balance-card, dll. SAMA seperti sebelumnya) ... */
+
+/* --- Input Section Styling Tambahan --- */
+#input-section input[type="date"] {
+    flex-grow: 1;
+    padding: 12px 0;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    border-radius: 4px;
+}
+
+/* --- Modal Styling --- */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 100; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(0,0,0,0.6); /* Lebih gelap untuk fokus login */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto; 
+    padding: 25px;
+    border-radius: 10px;
+    width: 90%; 
+    max-width: 400px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-content h2, .modal-content h3 {
+    text-align: center;
+    color: #4A90E2;
+}
+hr { border-top: 1px solid #eee; margin: 20px 0; }
+
+/* Tombol Logout dan Reset */
+.logout-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #FF5722; /* Oranye/Merah untuk Logout */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.reset-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #E53935; /* Merah untuk Reset */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.register-btn {
+    background-color: #36A2EB; /* Biru muda untuk daftar */
+}
